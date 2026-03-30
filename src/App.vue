@@ -1,7 +1,9 @@
-<script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-</script>
-
 <template>
-  <HelloWorld />
+  <main class="app-shell">
+    <CesiumViewer />
+  </main>
 </template>
+
+<script setup lang="ts">
+import CesiumViewer from './components/CesiumViewer.vue'
+</script>
