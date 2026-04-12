@@ -1,9 +1,9 @@
 <template>
   <main class="app-shell">
-    <CesiumViewer />
+    <AmapNationalViewer />
   </main>
 </template>
 
 <script setup lang="ts">
-import CesiumViewer from './components/CesiumViewer.vue'
+import AmapNationalViewer from './components/AmapNationalViewer.vue'
 </script>
